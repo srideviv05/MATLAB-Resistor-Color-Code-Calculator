@@ -1,2 +1,2 @@
 # MATLAB-Resistor-Color-Code-Calculator
-A menu-driven MATLAB application for bidirectional resistor color code conversion with tolerance analysis.
+A MATLAB application for bidirectional conversion between resistor color codes and resistance values with tolerance analysis and input validation.
